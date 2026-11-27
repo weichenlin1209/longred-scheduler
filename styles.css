@@ -20,7 +20,7 @@ button, input { font: inherit; }
 .brand-mark { position: absolute; top: 46px; right: 0; display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--ink); border-radius: 50%; font: 500 14px 'DM Mono', monospace; }
 .eyebrow, .step, footer, .drop-hint, .optional { font: 500 11px 'DM Mono', monospace; letter-spacing: .12em; }
 .eyebrow { color: var(--green); }
-h1 { max-width: 750px; margin: 20px 0 14px; font-size: clamp(42px, 7vw, 76px); line-height: 1.16; letter-spacing: -.055em; }
+h1 { max-width: 800px; margin: 20px 0 0px; font-size: clamp(35px, 7vw, 50px); line-height: 1.0; letter-spacing: -.055em; }
 h1 em { color: var(--green); font-style: normal; }
 .intro { max-width: 540px; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
 .workspace, .results { padding: 38px 0 44px; border-bottom: 1px solid var(--line); }
